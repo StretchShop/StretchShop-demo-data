@@ -1,0 +1,1 @@
+import{a as e,c as t}from"./stores-tTqjdbmM.js";function n(){let n=e(),{logged:r,profile:i,superadmined:a,email:o,remember:s,avatar:c,isLoggedIn:l,isAdmin:u}=t(n);return{userStore:n,logged:r,profile:i,superadmined:a,guestEmail:o,remember:s,avatar:c,isLoggedIn:l,isAdmin:u}}export{n as t};
