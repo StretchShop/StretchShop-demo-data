@@ -15,7 +15,7 @@
   "author": "Marcel Zubrik cw.sk",
   "license": "GPL-3.0",
   "dependencies": {
-    "glob": "^13.0.6",
+    "glob": "^15.0.17",
     "mongodb": "^7.9.0"
   },
   "engines": {
