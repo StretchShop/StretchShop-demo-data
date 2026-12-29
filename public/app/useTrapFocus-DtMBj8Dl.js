@@ -1,0 +1,11 @@
+import{wt as e}from"./stores-Cztnz38P.js";function t(){let t=null;function n(e,n){n?(e.focus({preventScroll:!0}),typeof t==`function`&&e.addEventListener(`keydown`,t)):typeof t==`function`&&e.removeEventListener(`keydown`,t)}return{vTrapFocus:{mounted:(r,{value:i})=>{t=t=>{let n=t.target;if(!n)return;let i=function(t){let n=e(t);return n?n.querySelectorAll(`a[href]:not([tabindex="-1"]),
+                                 area[href],
+                                 input:not([disabled]):not([type="hidden"]),
+                                 select:not([disabled]),
+                                 textarea:not([disabled]),
+                                 button:not([disabled]),
+                                 iframe,
+                                 object,
+                                 embed,
+                                 *[tabindex]:not([tabindex="-1"]):not([disabled]),
+                                 *[contenteditable]`):[]}(r);if(!i?.length){t.preventDefault();return}let a=i[0],o=i[i.length-1];n===a&&t.shiftKey&&t.key===`Tab`?(t.preventDefault(),o.focus()):n===o&&!t.shiftKey&&t.key===`Tab`&&(t.preventDefault(),a.focus())},i&&n(r,i)},beforeUnmount:e=>{n(e,!1),t=null},updated:(e,{value:t,oldValue:r})=>{t!==r&&n(e,t)}}}}export{t};

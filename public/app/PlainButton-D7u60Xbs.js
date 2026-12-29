@@ -1,0 +1,1 @@
+import{D as e}from"./stores-Cztnz38P.js";var t=(t,{slots:n,attrs:r})=>e(`button`,{type:`button`,...t,...r},n.default?.());export{t};
